@@ -1,6 +1,6 @@
 Welcome to the school_manager wiki!
 
- # 新規登録登録
+ # 新規登録
 * 新規登録する
 * ログインする
 * ログアウトする
